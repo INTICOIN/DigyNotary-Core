@@ -1,0 +1,25 @@
+[package]
+name = "digynotary-evm"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]
+digynotary-chainspec.workspace = true
+digynotary-consensus.workspace = true
+alloy-primitives.workspace = true
+alloy-rlp.workspace = true
+pqcrypto-dilithium = { workspace = true, optional = true }
+pqcrypto-traits = { workspace = true, optional = true }
+
+[features]
+default = ["std"]
+std = [
+    "digynotary-chainspec/std",
+    "digynotary-consensus/std",
+    "alloy-primitives/std",
+    "alloy-rlp/std",
+]
+ml-dsa = ["dep:pqcrypto-dilithium", "dep:pqcrypto-traits", "std"]

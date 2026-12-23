@@ -1,0 +1,10 @@
+[package]
+name = "digynotary-desktop-tauri"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+digynotary-chainspec = { path = "../../crates/digynotary-chainspec" }
+digynotary-evm = { path = "../../crates/digynotary-evm" }
+serde_json = "1"

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "network": "DigyNotary Mainnet",
+  "chainId": 77440,
+  "genesisHash": "0x86917c3027c4d9b73047810fe87fda517821e56eac15999e525fd5142ef0d05f",
+  "extraData": "0x4c6120766572646164207669766520656e2063616461206e6f646f2c207369206c6f20617061676173206572657320756e20636f72727570746f",
+  "extraDataUtf8": "La verdad vive en cada nodo, si lo apagas eres un corrupto",
+  "genesisAddresses": {
+    "dexLiquidity": "0x318E8290F28E1F23a549F8befC41cA1822D35fd3",
+    "coreDevelopment": "0x370333D1564391AA5A23bF181490951F0b410E98",
+    "ecosystemTreasury": "0x9FbF3436906bA6254e53b920fb1dEE376E07ED67"
+  },
+  "sha256": "4452c604a6c6ddda19dcbea832a50ee46049f8c5ff707807705b12c6615fb360",
+  "releaseSignature": {
+    "algorithm": "Ed25519",
+    "status": "pending",
+    "command": "openssl pkeyutl -sign -inkey <release-private-key.pem> -rawin -in deploy/mainnet/genesis-manifest.json -out deploy/mainnet/genesis-manifest.sig"
+  }
+}

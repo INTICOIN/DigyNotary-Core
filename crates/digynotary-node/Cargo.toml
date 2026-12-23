@@ -1,0 +1,19 @@
+[package]
+name = "digynotary-node"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish = false
+
+[[bin]]
+name = "digynotary-node"
+path = "src/main.rs"
+
+[dependencies]
+digynotary-chainspec.workspace = true
+digynotary-consensus = { workspace = true, features = ["checkpoint-secp256k1"] }
+digynotary-evm = { workspace = true, features = ["ml-dsa"] }
+digynotary-mempool.workspace = true
+reth-chainspec = { workspace = true, features = ["std"] }
+alloy-primitives = { workspace = true, features = ["std"] }

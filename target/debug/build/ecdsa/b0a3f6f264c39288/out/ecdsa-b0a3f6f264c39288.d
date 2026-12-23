@@ -1,0 +1,11 @@
+/run/media/wallas/Almacen/DigyNotary/DigyNotary-Core/target/debug/build/ecdsa/b0a3f6f264c39288/out/ecdsa-b0a3f6f264c39288.d: /home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecdsa-0.17.1/src/lib.rs /home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecdsa-0.17.1/src/recovery.rs /home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecdsa-0.17.1/src/der.rs /home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecdsa-0.17.1/src/hazmat.rs /home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecdsa-0.17.1/src/signing.rs /home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecdsa-0.17.1/src/verifying.rs /home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecdsa-0.17.1/src/../README.md
+
+/run/media/wallas/Almacen/DigyNotary/DigyNotary-Core/target/debug/build/ecdsa/b0a3f6f264c39288/out/libecdsa-b0a3f6f264c39288.rmeta: /home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecdsa-0.17.1/src/lib.rs /home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecdsa-0.17.1/src/recovery.rs /home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecdsa-0.17.1/src/der.rs /home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecdsa-0.17.1/src/hazmat.rs /home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecdsa-0.17.1/src/signing.rs /home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecdsa-0.17.1/src/verifying.rs /home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecdsa-0.17.1/src/../README.md
+
+/home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecdsa-0.17.1/src/lib.rs:
+/home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecdsa-0.17.1/src/recovery.rs:
+/home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecdsa-0.17.1/src/der.rs:
+/home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecdsa-0.17.1/src/hazmat.rs:
+/home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecdsa-0.17.1/src/signing.rs:
+/home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecdsa-0.17.1/src/verifying.rs:
+/home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecdsa-0.17.1/src/../README.md:

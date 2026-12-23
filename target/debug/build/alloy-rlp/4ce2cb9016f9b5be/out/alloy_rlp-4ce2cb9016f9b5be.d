@@ -1,0 +1,10 @@
+/run/media/wallas/Almacen/DigyNotary/DigyNotary-Core/target/debug/build/alloy-rlp/4ce2cb9016f9b5be/out/alloy_rlp-4ce2cb9016f9b5be.d: /home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-rlp-0.3.17/src/lib.rs /home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-rlp-0.3.17/src/decode.rs /home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-rlp-0.3.17/src/error.rs /home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-rlp-0.3.17/src/encode.rs /home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-rlp-0.3.17/src/header.rs /home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-rlp-0.3.17/src/../README.md
+
+/run/media/wallas/Almacen/DigyNotary/DigyNotary-Core/target/debug/build/alloy-rlp/4ce2cb9016f9b5be/out/liballoy_rlp-4ce2cb9016f9b5be.rmeta: /home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-rlp-0.3.17/src/lib.rs /home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-rlp-0.3.17/src/decode.rs /home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-rlp-0.3.17/src/error.rs /home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-rlp-0.3.17/src/encode.rs /home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-rlp-0.3.17/src/header.rs /home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-rlp-0.3.17/src/../README.md
+
+/home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-rlp-0.3.17/src/lib.rs:
+/home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-rlp-0.3.17/src/decode.rs:
+/home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-rlp-0.3.17/src/error.rs:
+/home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-rlp-0.3.17/src/encode.rs:
+/home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-rlp-0.3.17/src/header.rs:
+/home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-rlp-0.3.17/src/../README.md:

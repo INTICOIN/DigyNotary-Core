@@ -1,0 +1,14 @@
+/run/media/wallas/Almacen/DigyNotary/DigyNotary-Core/target/debug/build/serde/c8a440dc73d4f4f2/out/serde-c8a440dc73d4f4f2.d: /home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/lib.rs /home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/integer128.rs /home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/mod.rs /home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/de.rs /home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/ser.rs /run/media/wallas/Almacen/DigyNotary/DigyNotary-Core/target/debug/build/serde/7907fcc526ebf65b/out/private.rs
+
+/run/media/wallas/Almacen/DigyNotary/DigyNotary-Core/target/debug/build/serde/c8a440dc73d4f4f2/out/libserde-c8a440dc73d4f4f2.rlib: /home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/lib.rs /home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/integer128.rs /home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/mod.rs /home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/de.rs /home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/ser.rs /run/media/wallas/Almacen/DigyNotary/DigyNotary-Core/target/debug/build/serde/7907fcc526ebf65b/out/private.rs
+
+/run/media/wallas/Almacen/DigyNotary/DigyNotary-Core/target/debug/build/serde/c8a440dc73d4f4f2/out/libserde-c8a440dc73d4f4f2.rmeta: /home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/lib.rs /home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/integer128.rs /home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/mod.rs /home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/de.rs /home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/ser.rs /run/media/wallas/Almacen/DigyNotary/DigyNotary-Core/target/debug/build/serde/7907fcc526ebf65b/out/private.rs
+
+/home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/lib.rs:
+/home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/integer128.rs:
+/home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/mod.rs:
+/home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/de.rs:
+/home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/ser.rs:
+/run/media/wallas/Almacen/DigyNotary/DigyNotary-Core/target/debug/build/serde/7907fcc526ebf65b/out/private.rs:
+
+# env-dep:OUT_DIR=/run/media/wallas/Almacen/DigyNotary/DigyNotary-Core/target/debug/build/serde/7907fcc526ebf65b/out

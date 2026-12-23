@@ -1,0 +1,34 @@
+services:
+  digynotary-testnet:
+    image: rust:1.100
+    working_dir: /app
+    environment:
+      DGN_CHAIN_ID: "77441"
+      DGN_BURN_RECYCLE_VAULT: "0x000000000000000000000000000000000000dEaD"
+      CARGO_HOME: /cargo-home
+      CARGO_TARGET_DIR: ./.cargo-target
+    volumes:
+      - ../../:/app:ro
+      - ../../../reth:/reth:ro
+      - dgn-cargo-home:/cargo-home
+      - dgn-testnet-data:/data
+      - dgn-testnet-target:/app/.cargo-target
+    ports:
+      - "8545:8545"
+    command:
+      - bash
+      - -lc
+      - |
+        cargo run --manifest-path /reth/bin/reth/Cargo.toml -- \
+          node \
+          --chain /app/deploy/testnet/genesis.json \
+          --datadir /data \
+          --http \
+          --http.addr 0.0.0.0 \
+          --http.port 8545 \
+          --http.api eth,net,web3,txpool
+
+volumes:
+  dgn-cargo-home:
+  dgn-testnet-data:
+  dgn-testnet-target:

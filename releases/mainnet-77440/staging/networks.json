@@ -1,0 +1,24 @@
+{
+  "networks": {
+    "mainnet": {
+      "name": "DigyNotary Mainnet",
+      "chainId": 77440,
+      "nativeCurrency": {
+        "name": "DigyNotary",
+        "symbol": "DGN",
+        "decimals": 8
+      },
+      "hybridTxType": "0x04",
+      "eip7212": {
+        "enabled": true,
+        "activationBlock": 0
+      },
+      "genesisAddresses": {
+        "dexLiquidity": "0x318E8290F28E1F23a549F8befC41cA1822D35fd3",
+        "coreDevelopment": "0x370333D1564391AA5A23bF181490951F0b410E98",
+        "ecosystemTreasury": "0x9FbF3436906bA6254e53b920fb1dEE376E07ED67"
+      },
+      "burnRecycleVault": "0x000000000000000000000000000000000000dEaD"
+    }
+  }
+}

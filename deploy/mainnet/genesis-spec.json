@@ -1,0 +1,15 @@
+{
+  "chainId": 77440,
+  "timestamp": 0,
+  "extraData": "0x4c6120766572646164207669766520656e2063616461206e6f646f2c207369206c6f20617061676173206572657320756e20636f72727570746f",
+  "extraDataUtf8": "La verdad vive en cada nodo, si lo apagas eres un corrupto",
+  "alloc": {
+    "0x318E8290F28E1F23a549F8befC41cA1822D35fd3": "1500000000000000000",
+    "0x370333D1564391AA5A23bF181490951F0b410E98": "1500000000000000000",
+    "0x9FbF3436906bA6254e53b920fb1dEE376E07ED67": "1000000000000000000"
+  },
+  "hardforks": {
+    "eip7212ActivationBlock": 0,
+    "supernodesActivationBlock": 10001
+  }
+}

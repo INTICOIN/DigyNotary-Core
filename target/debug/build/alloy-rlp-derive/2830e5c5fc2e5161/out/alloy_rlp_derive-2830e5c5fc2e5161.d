@@ -1,0 +1,9 @@
+/run/media/wallas/Almacen/DigyNotary/DigyNotary-Core/target/debug/build/alloy-rlp-derive/2830e5c5fc2e5161/out/alloy_rlp_derive-2830e5c5fc2e5161.d: /home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-rlp-derive-0.3.17/src/lib.rs /home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-rlp-derive-0.3.17/src/de.rs /home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-rlp-derive-0.3.17/src/en.rs /home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-rlp-derive-0.3.17/src/utils.rs /home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-rlp-derive-0.3.17/src/../README.md
+
+/run/media/wallas/Almacen/DigyNotary/DigyNotary-Core/target/debug/build/alloy-rlp-derive/2830e5c5fc2e5161/out/liballoy_rlp_derive-2830e5c5fc2e5161.so: /home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-rlp-derive-0.3.17/src/lib.rs /home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-rlp-derive-0.3.17/src/de.rs /home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-rlp-derive-0.3.17/src/en.rs /home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-rlp-derive-0.3.17/src/utils.rs /home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-rlp-derive-0.3.17/src/../README.md
+
+/home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-rlp-derive-0.3.17/src/lib.rs:
+/home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-rlp-derive-0.3.17/src/de.rs:
+/home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-rlp-derive-0.3.17/src/en.rs:
+/home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-rlp-derive-0.3.17/src/utils.rs:
+/home/wallas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/alloy-rlp-derive-0.3.17/src/../README.md:

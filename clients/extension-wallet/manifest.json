@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "DigyNotary Wallet",
+  "version": "0.1.0",
+  "description": "MV3 wallet scaffold for DigyNotary Mainnet and Testnet",
+  "permissions": ["storage"],
+  "host_permissions": ["http://127.0.0.1:8545/*"],
+  "action": {
+    "default_title": "DigyNotary"
+  }
+}

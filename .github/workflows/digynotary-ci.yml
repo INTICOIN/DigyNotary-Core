@@ -1,0 +1,21 @@
+name: DigyNotary CI
+
+on:
+  pull_request:
+  push:
+    tags:
+      - "77440-*"
+
+jobs:
+  digynotary:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: foundry-rs/foundry-toolchain@v1
+      - uses: dtolnay/rust-toolchain@1.100.0
+      - name: Run normal pre-release gate
+        if: github.event_name == 'pull_request'
+        run: bash scripts/ci-gate.sh normal
+      - name: Run strict Mainnet release gate
+        if: startsWith(github.ref, 'refs/tags/77440-')
+        run: bash scripts/ci-gate.sh strict

@@ -1,0 +1,18 @@
+[package]
+name = "digynotary-mempool"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]
+digynotary-chainspec.workspace = true
+alloy-primitives.workspace = true
+
+[features]
+default = ["std"]
+std = [
+    "digynotary-chainspec/std",
+    "alloy-primitives/std",
+]
