@@ -2,13 +2,13 @@
 
 use crate::constants::{
     DGN_CORE_DEVELOPMENT_BASE_UNITS, DGN_ECOSYSTEM_TREASURY_BASE_UNITS,
-    DGN_LIQUIDITY_POOL_BASE_UNITS, EIP7212_ACTIVATION_BLOCK, GENESIS_EXTRA_DATA, MAINNET_CHAIN_ID,
-    SUPERNODE_PHASE_START_BLOCK, TESTNET_CHAIN_ID,
+    DGN_LIQUIDITY_POOL_BASE_UNITS, EIP7212_ACTIVATION_BLOCK, GENESIS_EXTRA_DATA, GENESIS_GAS_LIMIT,
+    MAINNET_CHAIN_ID, SUPERNODE_PHASE_START_BLOCK, TESTNET_CHAIN_ID,
 };
 use alloy_genesis::{ChainConfig, Genesis, GenesisAccount};
 use alloy_primitives::{Bytes, U256};
 use reth_chainspec::{Chain, ChainSpec, ChainSpecBuilder};
-use reth_ethereum_forks::{ChainHardforks, ForkCondition, hardfork};
+use reth_ethereum_forks::{ChainHardforks, DEV_HARDFORKS, ForkCondition, hardfork};
 
 hardfork!(DigyNotaryHardfork {
     Eip7212,
@@ -23,6 +23,7 @@ fn initial_genesis(chain_id: u64) -> Genesis {
             ..Default::default()
         },
         extra_data: Bytes::from_static(GENESIS_EXTRA_DATA),
+        gas_limit: GENESIS_GAS_LIMIT,
         timestamp,
         ..Default::default()
     };
@@ -69,16 +70,16 @@ fn initial_genesis(chain_id: u64) -> Genesis {
 }
 
 fn digynotary_hardforks() -> ChainHardforks {
-    ChainHardforks::from([
-        (
-            DigyNotaryHardfork::Eip7212,
-            ForkCondition::Block(EIP7212_ACTIVATION_BLOCK),
-        ),
-        (
-            DigyNotaryHardfork::Supernodes,
-            ForkCondition::Block(SUPERNODE_PHASE_START_BLOCK),
-        ),
-    ])
+    let mut forks = (*DEV_HARDFORKS).clone();
+    forks.insert(
+        DigyNotaryHardfork::Eip7212,
+        ForkCondition::Block(EIP7212_ACTIVATION_BLOCK),
+    );
+    forks.insert(
+        DigyNotaryHardfork::Supernodes,
+        ForkCondition::Block(SUPERNODE_PHASE_START_BLOCK),
+    );
+    forks
 }
 
 fn chain_spec(chain_id: u64) -> ChainSpec {
@@ -112,7 +113,7 @@ mod tests {
         SUPERNODE_REWARD_REDUCTION_NUMERATOR, TESTNET_CORE_DEVELOPMENT_ADDRESS,
         TESTNET_DEX_LIQUIDITY_ADDRESS, TESTNET_ECOSYSTEM_TREASURY_ADDRESS,
     };
-    use reth_ethereum_forks::Hardforks;
+    use reth_ethereum_forks::{EthereumHardfork, Hardforks};
 
     #[test]
     fn mainnet_and_testnet_have_distinct_chain_ids() {
@@ -135,6 +136,11 @@ mod tests {
         );
         assert_eq!(mainnet.genesis.extra_data.as_ref(), GENESIS_EXTRA_DATA);
         assert_eq!(testnet.genesis.extra_data.as_ref(), GENESIS_EXTRA_DATA);
+        assert_eq!(mainnet.genesis.gas_limit, GENESIS_GAS_LIMIT);
+        assert_eq!(testnet.genesis.gas_limit, GENESIS_GAS_LIMIT);
+        assert!(mainnet.is_fork_active_at_block(EthereumHardfork::London, 0));
+        assert!(mainnet.is_fork_active_at_timestamp(EthereumHardfork::Shanghai, 0));
+        assert!(mainnet.is_fork_active_at_timestamp(EthereumHardfork::Cancun, 0));
         assert_eq!(
             MAINNET_DEX_LIQUIDITY_ADDRESS,
             alloy_primitives::address!("0x318E8290F28E1F23a549F8befC41cA1822D35fd3")

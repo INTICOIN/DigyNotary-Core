@@ -19,14 +19,20 @@ services:
       - bash
       - -lc
       - |
-        cargo run --manifest-path /reth/bin/reth/Cargo.toml -- \
+        cargo run --manifest-path /reth/bin/reth/Cargo.toml --no-default-features --features portable -- \
+          init \
+          --chain /app/deploy/testnet/genesis.json \
+          --datadir /data &&
+        cargo run --manifest-path /reth/bin/reth/Cargo.toml --no-default-features --features portable -- \
           node \
+          --dev \
           --chain /app/deploy/testnet/genesis.json \
           --datadir /data \
           --http \
           --http.addr 0.0.0.0 \
           --http.port 8545 \
-          --http.api eth,net,web3,txpool
+          --http.api eth,net,web3,txpool \
+          --dev.block-time 400ms
 
 volumes:
   dgn-cargo-home:

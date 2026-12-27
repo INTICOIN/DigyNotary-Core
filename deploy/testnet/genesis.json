@@ -1,6 +1,22 @@
 {
   "config": {
-    "chainId": 77441
+    "chainId": 77441,
+    "homesteadBlock": "0x0",
+    "eip150Block": "0x0",
+    "eip155Block": "0x0",
+    "eip158Block": "0x0",
+    "byzantiumBlock": "0x0",
+    "constantinopleBlock": "0x0",
+    "petersburgBlock": "0x0",
+    "istanbulBlock": "0x0",
+    "berlinBlock": "0x0",
+    "londonBlock": "0x0",
+    "terminalTotalDifficulty": "0x0",
+    "terminalTotalDifficultyPassed": true,
+    "shanghaiTime": "0x0",
+    "cancunTime": "0x0",
+    "pragueTime": "0x0",
+    "osakaTime": "0x0"
   },
   "nonce": "0x0",
   "timestamp": "0x1",
@@ -9,5 +25,15 @@
   "difficulty": "0x0",
   "mixHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
   "coinbase": "0x0000000000000000000000000000000000000000",
-  "alloc": {}
+  "alloc": {
+    "4C3076166eAe46752A0a473609d06078a7caDDCD": {
+      "balance": "0x14d1120d7b160000"
+    },
+    "90407D58b35e13A2FC4c1ba78f9016C48355BbD9": {
+      "balance": "0x14d1120d7b160000"
+    },
+    "256F526333d4D95d8247a91E6Cd902D91711e4A7": {
+      "balance": "0xde0b6b3a7640000"
+    }
+  }
 }

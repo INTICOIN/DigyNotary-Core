@@ -51,7 +51,14 @@ Without Docker, run the node directly from `DigyNotary-Core`:
 
 The script uses `DigyNotary-Core/.cargo-target` as its writable Cargo target
 directory and verifies the Testnet ChainID and official genesis `extraData`
-before starting `digynotary-node --network testnet`.
+before initializing and starting Reth in local dev mode. The datadir defaults
+to `$HOME/dgn-testnet-data` on ext4 to avoid MDBX corruption on NTFS.
+
+Set `DGN_DATADIR` to override the writable datadir:
+
+```bash
+DGN_DATADIR=/home/wallas/dgn-testnet-data ./deploy/testnet/run-local-testnet.sh
+```
 
 ## Smoke checks
 

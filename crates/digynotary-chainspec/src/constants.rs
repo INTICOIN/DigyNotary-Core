@@ -29,6 +29,9 @@ pub const SUPERNODE_PHASE_START_BLOCK: u64 = 10_001;
 /// Phase 2 target block time in milliseconds.
 pub const PHASE2_BLOCK_TIME_MS: u64 = 400;
 
+/// Genesis block gas limit: 60,000,000 gas.
+pub const GENESIS_GAS_LIMIT: u64 = 60_000_000;
+
 /// Annual Supernode reward reduction numerator (88 / 100 = 12% annual reduction).
 pub const SUPERNODE_REWARD_REDUCTION_NUMERATOR: u64 = 88;
 

@@ -1,6 +1,7 @@
 {
   "chainId": 77440,
   "timestamp": 0,
+  "gasLimit": 60000000,
   "extraData": "0x4c6120766572646164207669766520656e2063616461206e6f646f2c207369206c6f20617061676173206572657320756e20636f72727570746f",
   "extraDataUtf8": "La verdad vive en cada nodo, si lo apagas eres un corrupto",
   "alloc": {
@@ -9,6 +10,22 @@
     "0x9FbF3436906bA6254e53b920fb1dEE376E07ED67": "1000000000000000000"
   },
   "hardforks": {
+    "homesteadBlock": 0,
+    "eip150Block": 0,
+    "eip155Block": 0,
+    "eip158Block": 0,
+    "byzantiumBlock": 0,
+    "constantinopleBlock": 0,
+    "petersburgBlock": 0,
+    "istanbulBlock": 0,
+    "berlinBlock": 0,
+    "londonBlock": 0,
+    "terminalTotalDifficulty": 0,
+    "terminalTotalDifficultyPassed": true,
+    "shanghaiTime": 0,
+    "cancunTime": 0,
+    "pragueTime": 0,
+    "osakaTime": 0,
     "eip7212ActivationBlock": 0,
     "supernodesActivationBlock": 10001
   }
